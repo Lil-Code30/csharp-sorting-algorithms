@@ -1,5 +1,6 @@
 ﻿using System;
 using csharp_sorting_algorithms.Sorting;
+using csharp_sorting_algorithms.Searching;
 
 class SortingMenu
 {
@@ -19,9 +20,15 @@ class SortingMenu
             Console.WriteLine("3. Merge Sort");
             Console.WriteLine("4. Quick Sort");
             Console.WriteLine("5. Selection Sort");
+            Console.WriteLine();
+            Console.WriteLine("========================================");
+            Console.WriteLine("       Searching ALGORITHM MENU");
+            Console.WriteLine("========================================");
+            Console.WriteLine();
+            Console.WriteLine("6. Binary Search");
             Console.WriteLine("0. Exit");
             Console.WriteLine();
-            Console.Write("Select a sorting algorithm (0-5): ");
+            Console.Write("Select a sorting algorithm (0-6): ");
 
             string choice = Console.ReadLine();
 
@@ -46,6 +53,10 @@ class SortingMenu
                 case "5":
                     Console.WriteLine("\n--- Selection Sort Selected ---");
                     RunSelectionSort();
+                    break;
+                case "6":
+                    Console.WriteLine("\n--- Binary Search Selected ---");
+                    RunBinarySearch();
                     break;
                 case "0":
                     exit = true;
@@ -112,5 +123,25 @@ class SortingMenu
          SelectionSort.Sort(array);
 
         Console.WriteLine("Sorted array: " + string.Join(", ", array));
+    }
+
+    static void RunBinarySearch()
+    {
+        int[] array = { 64, 25, 12, 22, 11, 1, 5, 23, 99, 45, 67, 34, 56 };
+        Console.WriteLine("Original array: " + string.Join(", ", array));
+
+        Console.WriteLine("EEnter the value to search: ");
+        int searchValue = Convert.ToInt32(Console.ReadLine());
+
+        int index = BinarySearch.Search(array, searchValue);
+
+        if(index == -1)
+        {
+            Console.WriteLine($"{searchValue} was not found in the array");
+        }
+        else
+        {
+            Console.WriteLine($"{searchValue} was found at index: {index}");
+        }
     }
 }
