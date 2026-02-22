@@ -69,7 +69,7 @@ class SortingMenu
         int[] array = { 64, 34, 25, 12, 22, 11, 90, 88, 45, 50 };
         Console.WriteLine("Original array: " + string.Join(", ", array));
 
-        // BubbleSort.Sort(array);
+         BubbleSort.Sort(array);
 
         Console.WriteLine("Sorted array: " + string.Join(", ", array));
     }
