@@ -109,7 +109,7 @@ class SortingMenu
         int[] array = { 64, 25, 12, 22, 11, 99, 45, 67, 34, 56 };
         Console.WriteLine("Original array: " + string.Join(", ", array));
 
-        // SelectionSort.Sort(array);
+         SelectionSort.Sort(array);
 
         Console.WriteLine("Sorted array: " + string.Join(", ", array));
     }
