@@ -1,4 +1,5 @@
 ﻿using System;
+using csharp_sorting_algorithms.Sorting;
 
 class SortingMenu
 {
@@ -98,7 +99,7 @@ class SortingMenu
         int[] array = { 10, 7, 8, 9, 1, 5, 23, 45, 12, 33 };
         Console.WriteLine("Original array: " + string.Join(", ", array));
 
-        // QuickSort.Sort(array);
+         QuickSort.Sort(array);
 
         Console.WriteLine("Sorted array: " + string.Join(", ", array));
     }
