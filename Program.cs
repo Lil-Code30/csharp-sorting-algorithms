@@ -89,7 +89,7 @@ class SortingMenu
         int[] array = { 38, 27, 43, 3, 9, 82, 10, 1, 15, 6 };
         Console.WriteLine("Original array: " + string.Join(", ", array));
 
-        // MergeSort.Sort(array);
+         MergeSort.Sort(array);
 
         Console.WriteLine("Sorted array: " + string.Join(", ", array));
     }
